@@ -17,7 +17,7 @@
 | `onSubmit` | `(e: React.FormEvent) => void` | form 제출 시 실행 함수 | `undefined` |
 
 
-## ✅ Modal 컴포넌트 사용 예시 모음
+### 🧠 Modal 컴포넌트 사용 예시
 
 > ✨ 위의 예시는 Modal 컴포넌트 사용 방식 중 일부입니다.  
 > **상황에 맞게 `title`, `description`, 버튼 구성 및 내부 콘텐츠를 자유롭게 변경하여 사용하셔도 됩니다.**  
@@ -161,7 +161,6 @@
 | `openModal` | `(type: ModalType) => void` | 지정한 타입의 모달을 여는 함수 | - |
 | `closeModal` | `() => void` | 모달을 닫는 함수 | - |
 
----
 
 ### 📌 모달 타입 (`ModalType`)
 
@@ -178,7 +177,6 @@ type ModalType =
   | null;
 ```
 
----
 
 ### 🧠 사용 예시
 
