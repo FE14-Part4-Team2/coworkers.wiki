@@ -150,7 +150,7 @@
 ```
 ## ✅ useModalStore (Zustand 상태 관리)
 
-Zustand를 사용하여 전역에서 모달 상태를 관리하는 store입니다.
+> Zustand를 사용하여 전역에서 모달 상태를 관리하는 store입니다.
 
 ### State & Actions
 
