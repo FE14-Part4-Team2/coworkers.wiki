@@ -70,7 +70,7 @@
 
 ---
 
-## 🧪 사용 예시
+## 🧪 사용 예시 - trigger 있는 버전
 
 ```tsx
 import DropDown from "@/components/DropDown";
@@ -93,3 +93,24 @@ function MyProfileMenu({ user, onLogout }) {
     </DropDown>
   );
 }
+
+---
+
+## 🧪 사용 예시 - trigger 없는 버전
+```tsx
+ <DropDownMenu
+        isOpen={isOpen}
+        className="w-[8.5rem] absolute mt-2 right-0 text-center"
+      >
+        <DropDownItem>
+          <Link href="/myhistory">마이 히스토리</Link>
+        </DropDownItem>
+        <DropDownItem>
+          <Link href="/join">팀 참여</Link>
+        </DropDownItem>
+        <DropDownItem>
+          <Link href="/user-setting">계정 설정</Link>
+        </DropDownItem>
+        <DropDownItem>로그아웃</DropDownItem>
+      </DropDownMenu>
+
