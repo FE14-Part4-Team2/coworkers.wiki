@@ -94,14 +94,13 @@ function MyProfileMenu({ user, onLogout }) {
   );
 }
 
+```
+
 ---
 
 ## 🧪 사용 예시 - trigger 없는 버전
 ```tsx
- <DropDownMenu
-        isOpen={isOpen}
-        className="w-[8.5rem] absolute mt-2 right-0 text-center"
-      >
+      <DropDownMenu isOpen={isOpen}>
         <DropDownItem>
           <Link href="/myhistory">마이 히스토리</Link>
         </DropDownItem>
