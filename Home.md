@@ -10,4 +10,4 @@
 - 🪂[Dropdown 컴포넌트](Dropdown-컴포넌트)
 - 🍞[Toast 컴포넌트](Toast-컴포넌트)
 - 🦴[Skeleton 컴포넌트](Skeleton-컴포넌트)
-- 🤔[ErrorBoundary 컴포넌트](Errorboundary-컴포넌트)
+- 🤔[AsyncBoundary 컴포넌트](AsyncBoundary-컴포넌트)
